@@ -1,5 +1,5 @@
 ## 🎉 Wiki
-[🏠 Home](https://github.com/DaanKorver/connecting-people-realtime-web-app/wiki)
+[🏠 Home](https://github.com/DaanKorver/connecting-people-realtime-web-app/wiki)  
 [👀 Analyseren](https://github.com/DaanKorver/connecting-people-realtime-web-app/wiki/%F0%9F%91%80-Analyseren)  
 [🎨 Ontwerpen](https://github.com/DaanKorver/connecting-people-realtime-web-app/wiki/%F0%9F%8E%A8-Ontwerpen)  
 [🔨 Bouwen](https://github.com/DaanKorver/connecting-people-realtime-web-app/wiki/%F0%9F%94%A8-Bouwen)  
