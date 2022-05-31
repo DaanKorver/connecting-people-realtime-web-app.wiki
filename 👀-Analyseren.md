@@ -18,6 +18,8 @@ Een applicatie waarbij studenten real time sketchnotes met elkaar kunnen maken e
 **Chatbot**  
 Een chatbot die ingeprogameerde antwoorden heeft voor bepaalde keywords
 
+
+### 🤔 Conclusie
 We hebben deze idee vervolgens met elkaar besproken om te kijken wat we wilden gaan doen. Hier is uit gekomen dat wij het Project Board wilden gaan maken voor de opdrachtgever Chippr.
 
 Omdat we nu wisten wat we wilde gaan doen, zijn we begonnen met schetsen.
