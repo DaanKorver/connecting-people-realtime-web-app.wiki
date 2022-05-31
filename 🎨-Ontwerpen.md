@@ -14,3 +14,9 @@ Na de analyse fase zijn we beide begonnen met schetsen. Eerst op papier en vervo
 ![Schets #2](https://user-images.githubusercontent.com/30351629/171156833-958c10b7-1467-4b42-8416-e2cb15ff0348.jpg)
 ![Schets #3](https://user-images.githubusercontent.com/30351629/171156835-528f243c-f4ec-44f4-bfab-bfdfb4b5fc00.jpg)
 
+## Schetsen Boudewijn
+
+### Papier
+
+
+
