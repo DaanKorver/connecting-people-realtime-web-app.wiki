@@ -7,6 +7,6 @@
 [💻 Code conventies](https://github.com/DaanKorver/connecting-people-realtime-web-app/wiki/%F0%9F%92%BB-Code-conventies)
 
 ## 🚀 Repository
-[💻 Code](https://github.com/DaanKorver/connecting-people-realtime-web-app)
+[💻 Code](https://github.com/DaanKorver/connecting-people-realtime-web-app)  
 [📗 Issues](https://github.com/DaanKorver/connecting-people-realtime-web-app/issues)  
 [📂 Github Projects](https://github.com/DaanKorver/connecting-people-realtime-web-app/projects/1)
