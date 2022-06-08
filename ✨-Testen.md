@@ -1,0 +1,1 @@
+Het testen van onze code en applicatie ging constant in goed overleg en met duidelijke doelen. Iedere keer als een van ons een 
