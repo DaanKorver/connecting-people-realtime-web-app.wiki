@@ -1,1 +1,0 @@
-De integratie van ons project was niet heel ingewikkeld. Het integreren van dit project hield voor ons in dat wij het project online gingen hosten op Heroku. Hier hebben wij wel mee gewacht totdat wij een bijna afgemaakte applicatie hadden, omdat wij geen half werk online wilde zetten.
