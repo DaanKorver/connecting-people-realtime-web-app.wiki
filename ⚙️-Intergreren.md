@@ -1,0 +1,1 @@
+Het integreren van dit project stelde niet heel erg veel voor. Wij hebben toen het project bijna klaar was het project via Heroku online gezet en deze link geplaatst in de readme van dit project. Voor de rest viel er voor ons bij dit project niet heel veel te integreren.
